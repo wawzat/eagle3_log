@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/home/admin/eagle3_log/.venv/bin/python
 import os
 
 import pandas as pd
