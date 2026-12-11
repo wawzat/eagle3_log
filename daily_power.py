@@ -1,9 +1,9 @@
 #!/home/admin/eagle3_log/.venv/bin/python
 import os
-
+from pathlib import Path
 import pandas as pd
 
-CSV_FILE = "eagle3_log.csv"
+CSV_FILE = Path(__file__).resolve().parent / "eagle3_log.csv"
 PACIFIC_TIMEZONE = "America/Los_Angeles"
 
 if not os.path.isfile(CSV_FILE):
